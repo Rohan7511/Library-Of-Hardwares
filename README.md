@@ -39,26 +39,6 @@ The Library of Hardwares is a web-based platform that enables students, operator
 - Update stock quantities
 - Manage all hardware records
 
-## 🏗️ Project Structure
-
-Library-Of-Hardwares/
-├── frontend/                 # Client-side application
-│   ├── index.html           # Main HTML entry point
-│   ├── app.js               # Core application logic & routing
-│   ├── styles.css           # Styling & UI components
-│   └── start.bat            # Batch script for local development
-│
-├── backend/                 # Server-side API
-│   ├── server.js            # Express server entry point
-│   ├── package.json         # Node.js dependencies
-│   ├── config/              # Database & environment configuration
-│   ├── controllers/         # Request handlers
-│   ├── routes/              # API endpoints
-│   ├── middleware/          # Authentication & validation
-│   └── utils/               # Helper functions
-│
-└── README.md
-
 ## Tech Stack
 
 Frontend:
